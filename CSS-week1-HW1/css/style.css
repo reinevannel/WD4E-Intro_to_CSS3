@@ -1,4 +1,16 @@
-/* CSS Week 1 HW1 - Single stylesheet for all three pages */
+/* Skip link */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #000;
+  color: white;
+  padding: 8px;
+  z-index: 100;
+}
+.skip-link:focus {
+  top: 0;
+}
 
 body {
   font-family: Arial, Helvetica, sans-serif;
@@ -16,31 +28,32 @@ header {
 }
 
 nav {
+  display: inline-block;
+  width: 80%;
   background-color: #1b5e20;
   padding: 10px 0;
-}
-
-main {
-  background-color: #ffffff;
-  font-size: 18px;
-  padding: 20px;
-  max-width: 900px;
-  margin: 20px auto;
-  border-radius: 8px;
-}
-
-footer {
-  background-color: #2e7d32;
-  color: white;
   text-align: center;
-  padding: 15px;
-  margin-top: 20px;
 }
 
+/* Ancien style des li commenté */
+/*
 li {
   display: inline-block;
   width: 180px;
-  text-align: center;
+}
+*/
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 15px;
+}
+
+/* Image seulement dans le nav */
+nav img {
+  width: 10%;
+  height: auto;
 }
 
 h1 {
@@ -50,27 +63,50 @@ h1 {
   margin: 10px 0;
 }
 
+main {
+  background-color: #ffffff;
+  font-size: 18px;
+  padding: 20px;
+  max-width: 900px;
+  margin: 20px auto;
+}
+
 p {
   line-height: 1.6;
 }
 
-nav a {
-  color: white;
-  text-decoration: none;
-  font-weight: bold;
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: center;
+  align-items: center;
+  row-gap: 20px;
+  column-gap: 20px;
 }
 
-nav a:hover,
-nav a:focus {
-  text-decoration: underline;
-}
-
-img {
-  max-width: 100%;
+.grid img {
+  width: 100%;
   height: auto;
-  margin: 5px;
 }
 
-main div {
+/* Flex */
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 15px;
+}
+
+.flex img {
+  width: 180px;
+  height: auto;
+}
+
+footer {
+  background-color: #2e7d32;
+  color: white;
   text-align: center;
+  padding: 15px;
+  margin-top: 20px;
 }
